@@ -4,10 +4,28 @@
     <session-factory>
         <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
         <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/demoHibernate</property>
-        <property name="hibernate.connection.username">YOUR_USERNAME</property>
-        <property name="hibernate.connection.password">YOUR_DB_PASSWORD</property>
+        <!-- <property name="hibernate.connection.username">YOUR_USERNAME</property> -->
+        <!-- <property name="hibernate.connection.password">YOUR_DB_PASSWORD</property> -->
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">mju7&amp;UJM</property>
         <property name="hibernate.dialect">org.hibernate.dialect.MySQL5Dialect</property>
         <property name="hbm2ddl.auto">update</property>
         <property name="show_sql">true</property>
+
+        <!-- Enable Second Level Cache -->
+        <property name="hibernate.cache.use_second_level_cache"> true </property>
+
+        <!-- Use JCache with Ehcache -->
+        <property name="hibernate.cache.region.factory_class"> jcache </property>
+
+        <!-- Specify JCache provider -->
+        <property name="hibernate.javax.cache.provider"> org.ehcache.jsr107.EhcacheCachingProvider </property>
+
+        <!-- Specify Ehcache configuration -->
+        <property name="hibernate.javax.cache.uri"> ehcache.xml </property>
+
+        <!-- Enable Hibernate statistics -->
+        <property name="hibernate.generate_statistics"> true </property>
+
     </session-factory>
 </hibernate-configuration>
