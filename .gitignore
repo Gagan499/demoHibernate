@@ -1,0 +1,104 @@
+
+# ==============================
+# Java compiled files
+# ==============================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# ==============================
+# Maven
+# ==============================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# ==============================
+# IDE - IntelliJ IDEA
+# ==============================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ==============================
+# IDE - Eclipse
+# ==============================
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+
+# ==============================
+# IDE - VS Code
+# ==============================
+.vscode/
+.history/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+log/
+
+# ==============================
+# Operating System files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.swp
+*.bak
+*.orig
+*~
+
+# ==============================
+# Environment and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# ==============================
+# Java build tools
+# ==============================
+.gradle/
+build/
+
+# ==============================
+# Test reports
+# ==============================
+surefire-reports/
+failsafe-reports/
+
+# ==============================
+# Database files
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================
+# Miscellaneous
+# ==============================
+coverage/
+.cache/
