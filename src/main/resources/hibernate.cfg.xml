@@ -12,20 +12,38 @@
         <property name="hbm2ddl.auto">update</property>
         <property name="show_sql">true</property>
 
+        <!--   Option 1 for Second Level Cache -->
+
         <!-- Enable Second Level Cache -->
-        <property name="hibernate.cache.use_second_level_cache"> true </property>
+        <!-- <property name="hibernate.cache.use_second_level_cache"> true </property> -->
 
         <!-- Use JCache with Ehcache -->
-        <property name="hibernate.cache.region.factory_class"> jcache </property>
+        <!-- <property name="hibernate.cache.region.factory_class"> jcache </property> -->
 
         <!-- Specify JCache provider -->
-        <property name="hibernate.javax.cache.provider"> org.ehcache.jsr107.EhcacheCachingProvider </property>
+        <!-- <property name="hibernate.javax.cache.provider">
+        org.ehcache.jsr107.EhcacheCachingProvider </property> -->
 
         <!-- Specify Ehcache configuration -->
-        <property name="hibernate.javax.cache.uri"> ehcache.xml </property>
+        <!-- <property name="hibernate.javax.cache.uri"> ehcache.xml </property> -->
 
         <!-- Enable Hibernate statistics -->
-        <property name="hibernate.generate_statistics"> true </property>
+        <!-- <property name="hibernate.generate_statistics"> true </property> -->
+
+        <!-- Option 2 for second level cache -->
+
+        <!-- Enable Second Level Cache -->
+        <property name="hibernate.cache.use_second_level_cache">true</property>
+
+        <!-- Use Redisson as the cache region factory -->
+        <property name="hibernate.cache.region.factory_class">
+            org.redisson.hibernate.RedissonRegionFactory</property>
+
+        <!-- Point Redisson at the config file -->
+        <property name="hibernate.cache.redisson.config">redisson.yaml</property>
+
+        <!-- Enable Hibernate statistics -->
+        <property name="hibernate.generate_statistics">true</property>
 
     </session-factory>
 </hibernate-configuration>
